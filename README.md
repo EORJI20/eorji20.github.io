@@ -1,4 +1,4 @@
-# bawertL Developer Website V0.1.7
+# bawertL Developer Website V0.1.8
 
 Lokale, noch nicht veröffentlichte Weiterentwicklung auf Grundlage von V0.1.5. V0.1.4 bleibt verworfen. HTML, CSS und JavaScript ohne Buildprozess. Keine neuen GitHub-Repositories oder Einstellungen wurden angelegt.
 
@@ -41,3 +41,10 @@ Kompakte V0.1.3-Proportionen, echte Statistik-Messpunkte (Archivstand 10.12.2026
 - Community-Bereich, Navigation dorthin, GitHub-Discussions-/Issues-Weiterleitungen und Giscus-Laufzeitlogik entfernt. Datenschutzhinweise angepasst. Roadmap zeigt ein eigenständiges Ideenboard nur als mögliche künftige Funktion. Der frühere Community-Button im Hero führt jetzt zu Updates.
 - Layout, Projektbilder, Support, Design Lab, Statistik-Synchronisation und externe Referenzen unverändert. Kein zusätzlicher ungeprüfter Katalogeintrag.
 - Update-ZIP enthält nur geänderte Dateien. Die bestehende `.github`-Automation, `data/public.json`, `config.js` und `.nojekyll` nicht überschreiben. Historische Giscus-Beschreibungen oben beziehen sich ausschließlich auf ältere Versionen.
+
+## V0.1.8 – Projekt- und Store-Marken
+- Eigenes grün-goldenes Zelda Cheat Menu Logo mit bL.-Signatur als lokales WebP auf der Projektkarte. Die Detailansicht behält die dynamischen README-Screenshots und das Logo als letzten Fallback.
+- RecompStore: offizielle helle/dunkle SVG-Wortmarken aus dem Anbieter-README (https://github.com/elripalda/RecompStore), direkt vom Anbieter geladen.
+- AI Rank: Ladeversuch über den üblichen Favicon-Endpunkt `https://airanks.app/favicon.ico`; dieser ist nicht bestätigt. Bei Ladefehler bleibt das vorhandene Symbol sichtbar. Externe Originaldateien konnten nicht abgerufen werden; kein nachgezeichnetes Fremdlogo.
+- Keine bestätigte ProsperoStore-Listung hinzugefügt.
+- Bestehende GitHub Actions, gemeinsame Statistiken, Daten, Konfiguration und übrige Projektbilder unverändert.

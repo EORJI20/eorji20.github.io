@@ -47,8 +47,8 @@ const svgNS='http://www.w3.org/2000/svg';
 function makeIcon(kind){const svg=document.createElementNS(svgNS,'svg'),path=document.createElementNS(svgNS,'path');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('aria-hidden','true');path.setAttribute('d',paths[kind]||paths.generic);svg.append(path);return svg}
 let sharedHistory=[],sharedArtwork={},sharedLoaded=false;
 function safeArtwork(url,p){try{const u=new URL(url);return u.protocol==='https:'&&((u.hostname==='raw.githubusercontent.com'&&u.pathname.toLowerCase().startsWith('/'+config.owner.toLowerCase()+'/'+p.name.toLowerCase()+'/'))||(u.hostname==='github.com'&&u.pathname.startsWith('/user-attachments/assets/')))}catch{return false}}
-function artworkOptions(p){const info=visualSources[p.name||p.title]||{}, entry=sharedArtwork[p.name];const urls=Array.isArray(entry?.urls)?entry.urls.filter(x=>typeof x==='string'&&safeArtwork(x,p)).slice(0,8):[];const dynamic=urls.map(url=>{if(url.startsWith('https://raw.githubusercontent.com/')&&entry.revision){const u=new URL(url);u.searchParams.set('v',entry.revision);return u.href}return url});return [...new Set([...dynamic,...(info.url?[info.url]:[])])]}
-function addArtwork(art,p,detail=false){const info=visualSources[p.name||p.title]||{};const fallback=elem('div','art-fallback');fallback.append(makeIcon(info.icon),elem('span','art-caption',p.art|| (p.name==='bawertl.github.io'?'bL.':p.title)));art.append(fallback);const candidates=artworkOptions(p);function attempt(){const src=candidates.shift();if(!src)return;const img=elem('img','project-image');img.alt=detail?p.title:'';img.loading=detail?'eager':'lazy';img.decoding='async';img.referrerPolicy='no-referrer';const fail=()=>{img.remove();attempt()};img.addEventListener('load',()=>{const min=info.min??224;if(img.naturalWidth>=min&&img.naturalHeight>=Math.min(min,224)){art.classList.add('has-image')}else fail()},{once:true});img.addEventListener('error',fail,{once:true});img.src=src;art.append(img)}attempt()}
+function artworkOptions(p,detail=false){const info=visualSources[p.name||p.title]||{}, entry=sharedArtwork[p.name];const urls=Array.isArray(entry?.urls)?entry.urls.filter(x=>typeof x==='string'&&safeArtwork(x,p)).slice(0,8):[];const dynamic=urls.map(url=>{if(url.startsWith('https://raw.githubusercontent.com/')&&entry.revision){const u=new URL(url);u.searchParams.set('v',entry.revision);return u.href}return url});const sources=[...dynamic,...(info.url?[info.url]:[])];if(p.name==='bawertL-Zelda-OoTR-PS5-Cheat-Menu'){const logo='assets/zelda-cheat-menu-logo.webp';detail?sources.push(logo):sources.unshift(logo)}return [...new Set(sources)]}
+function addArtwork(art,p,detail=false){const info=visualSources[p.name||p.title]||{};const fallback=elem('div','art-fallback');fallback.append(makeIcon(info.icon),elem('span','art-caption',p.art|| (p.name==='bawertl.github.io'?'bL.':p.title)));art.append(fallback);const candidates=artworkOptions(p,detail);function attempt(){const src=candidates.shift();if(!src)return;const img=elem('img','project-image');img.alt=detail?p.title:'';img.loading=detail?'eager':'lazy';img.decoding='async';img.referrerPolicy='no-referrer';const fail=()=>{img.remove();attempt()};img.addEventListener('load',()=>{const min=info.min??224;if(img.naturalWidth>=min&&img.naturalHeight>=Math.min(min,224)){art.classList.add('has-image')}else fail()},{once:true});img.addEventListener('error',fail,{once:true});img.src=src;art.append(img)}attempt()}
 async function loadShared(){const remote='https://raw.githubusercontent.com/'+encodeURIComponent(config.owner)+'/'+encodeURIComponent(config.owner+'.github.io')+'/main/data/public.json';for(const url of [remote,'data/public.json']){try{const res=await fetch(url,{cache:'no-cache',signal:AbortSignal.timeout(10000)});if(!res.ok)continue;const payload=await res.json();if(!Array.isArray(payload.history)||!payload.history.length||!payload.history.every(validPoint))continue;sharedHistory=payload.history.sort((a,b)=>Date.parse(a.stamp)-Date.parse(b.stamp));sharedArtwork=payload.artwork&&typeof payload.artwork==='object'?payload.artwork:{};sharedLoaded=sharedHistory.length>1;render();return}catch{}}}
 
 const detailDialog=$('projectDialog');let detailProject=null;
@@ -111,3 +111,29 @@ const artObserver='IntersectionObserver' in window?new IntersectionObserver(entr
 function observeArt(){if(artObserver){artObserver.disconnect();document.querySelectorAll('.project,.recognition-card').forEach(el=>{if(!el.dataset.seen)artObserver.observe(el)})}}
 if('IntersectionObserver' in window)new IntersectionObserver(entries=>{studioVisible=entries[0].isIntersecting;renderMotion()}).observe($('studioStage'));
 let fresh=false;try{const cache=JSON.parse(getLocal('bawertl-cache-v1')||'null');if(cache&&Array.isArray(cache.data)&&Number.isFinite(Date.parse(cache.stamp))&&Date.now()-Date.parse(cache.stamp)<86400000){data=cache.data;stamp=cache.stamp;mode='cached';fresh=Date.now()-Date.parse(stamp)<900000}}catch{}render();loadShared();if(!fresh)refresh();
+
+// V0.1.8: external brand images retain the existing accessible card title and fallback.
+function installRecognitionBrands(){
+ const root=document.documentElement;
+ const recomp=document.querySelector('.brand-recomp');
+ const ai=document.querySelector('.brand-airank');
+ function loadBrand(box,url){
+  if(!box||box.dataset.brandUrl===url)return;
+  box.dataset.brandUrl=url;
+  box.classList.remove('brand-loaded');
+  box.querySelector('img')?.remove();
+  const img=elem('img','recognition-logo');
+  img.alt='';img.decoding='async';img.referrerPolicy='no-referrer';
+  img.addEventListener('load',()=>{if(img.isConnected&&img.naturalWidth>0&&img.naturalHeight>0)box.classList.add('brand-loaded')},{once:true});
+  img.addEventListener('error',()=>{if(img.isConnected){box.classList.remove('brand-loaded');img.remove()}},{once:true});
+  box.append(img);img.src=url;
+ }
+ const mq=matchMedia('(prefers-color-scheme: dark)');
+ function updateRecomp(){const dark=root.dataset.theme?root.dataset.theme==='dark':mq.matches;loadBrand(recomp,'https://recompstore.com/assets/press/logo-horizontal-'+(dark?'white':'dark')+'.svg')}
+ updateRecomp();
+ new MutationObserver(updateRecomp).observe(root,{attributes:true,attributeFilter:['data-theme']});
+ mq.addEventListener('change',updateRecomp);
+ // Conventional first-party favicon endpoint; availability has not been verified.
+ loadBrand(ai,'https://airanks.app/favicon.ico');
+}
+installRecognitionBrands();
