@@ -1,6 +1,6 @@
-# bawertL Developer Website V0.1.4
+# bawertL Developer Website V0.1.5
 
-Lokale, nicht veröffentlichte Weiterentwicklung von V0.1.2. HTML, CSS und JavaScript ohne Buildprozess. Keine neuen GitHub-Repositories oder Einstellungen wurden angelegt.
+Lokale, noch nicht veröffentlichte Weiterentwicklung auf Grundlage von V0.1.3 (V0.1.4 wird ersetzt). HTML, CSS und JavaScript ohne Buildprozess. Keine neuen GitHub-Repositories oder Einstellungen wurden angelegt.
 
 ## Lokal öffnen
 ZIP vollständig entpacken. `index.html` im Browser öffnen. Für einen zuverlässigen lokalen Test optional im Ordner `python -m http.server 8000` starten und `http://localhost:8000` öffnen. Die GitHub-Abfrage erfordert Internet. Bei Ausfall bleibt der beschriftete Archivstand bzw. ein höchstens 24 Stunden alter lokaler Cache sichtbar. Der Archivstand 10.12.2026 21:40 MEZ stammt aus dem Projektchat (371 Abrufe, 5 Sterne, 5 öffentliche Projekte). Neue Werte werden nur nach vollständiger erfolgreicher Abfrage angezeigt. Alle veröffentlichten Release-Assets werden summiert, keine eindeutigen Nutzer. Die Ansicht zeigt die neueste reguläre Version je Projekt, andernfalls die neueste Vorabversion. API-Limits gelten; 15 Minuten Cache, manuelles Aktualisieren möglich. Keine Zugangsdaten oder API-Tokens im Browser.
@@ -25,11 +25,5 @@ Responsive, systembasierte Apple-inspirierte Typografie, Hell/Dunkel, DE/EN, Pro
 - https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api
 - https://giscus.app/
 
-
-## V0.1.4 – Support-Spotlight, Trendkarten und Feinschliff
-
-- Unterstützungsbereich deutlich hervorgehoben mit charmanter Formulierung und freiwilligem Ko-fi-Hinweis.
-- GitHub-Statistik-Karten mit kleinen Trendlinien/Sparklines und Delta-Badges gegenüber der bisherigen Archivbasis.
-- Projektkarten optisch individualisiert durch sekundäre Art-Labels.
-- Updates-Bereich als visuellere Timeline/Release-Liste verfeinert.
-- Footer/Version auf V0.1.4 aktualisiert.
+## V0.1.5
+Kompakte V0.1.3-Proportionen, echte Statistik-Messpunkte (Archivstand 10.12.2026 21:40 MEZ und bis zu 30 erfolgreiche lokale GitHub-Abrufe, keine erfundenen Zwischenwerte), Projekt-Originalbilder über nachgewiesene README-Quellen mit Größenprüfung und Vektorfallback, kompakte Projekt-Detailansichten, Design Lab (Material, Federbewegung, Licht), kleine Ko-fi-Einladung nach dem Portfolio, Timeline und Navigationsreflexe. Externe Logos bleiben neutrale Piktogramme, solange keine geprüften Originale vorliegen. Keine privaten Porsche-Bilder. Giscus benötigt weiterhin echte Einrichtung; keine erfundenen Kommentare. Projektbilder können zusätzliche GitHub-Verbindungen auslösen; technische Datenschutzhinweise wurden ergänzt. Vor Live-Upload testen; bestehende .nojekyll und config.js nicht überschreiben, falls auf GitHub bereits konfiguriert.
