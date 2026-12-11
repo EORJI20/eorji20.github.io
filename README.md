@@ -1,4 +1,4 @@
-# bawertL Developer Website V0.1.3
+# bawertL Developer Website V0.1.4
 
 Lokale, nicht veröffentlichte Weiterentwicklung von V0.1.2. HTML, CSS und JavaScript ohne Buildprozess. Keine neuen GitHub-Repositories oder Einstellungen wurden angelegt.
 
@@ -24,3 +24,12 @@ Responsive, systembasierte Apple-inspirierte Typografie, Hell/Dunkel, DE/EN, Pro
 - https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
 - https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api
 - https://giscus.app/
+
+
+## V0.1.4 – Support-Spotlight, Trendkarten und Feinschliff
+
+- Unterstützungsbereich deutlich hervorgehoben mit charmanter Formulierung und freiwilligem Ko-fi-Hinweis.
+- GitHub-Statistik-Karten mit kleinen Trendlinien/Sparklines und Delta-Badges gegenüber der bisherigen Archivbasis.
+- Projektkarten optisch individualisiert durch sekundäre Art-Labels.
+- Updates-Bereich als visuellere Timeline/Release-Liste verfeinert.
+- Footer/Version auf V0.1.4 aktualisiert.
