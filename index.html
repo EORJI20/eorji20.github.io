@@ -1,16 +1,296 @@
-<!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="description" content="bawertL — Independent development. Projects and releases."><title>bawertL — Independent Development</title><link rel="icon" href="assets/brand.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><script defer src="config.js"></script><script defer src="app.js"></script></head>
-<body><a class="skip" href="#projects">Projekte / Projects</a><header><nav class="shell"><a href="#home" class="brand"><span class="mark">bL.</span>bawertL<span class="brand-sub"> / DEV</span></a><div class="navlinks" id="navlinks"><a href="#projects" data-t="navProjects">Projekte</a><a href="#recognition" data-t="navRecognition">Im Netz</a><a href="#design" data-t="navDesign">Design</a><a href="#news" data-t="navNews">Updates</a></div><div class="controls"><button id="menuToggle" type="button" aria-controls="navlinks" aria-expanded="false" aria-label="Menü" class="mobile-menu"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg></button><button id="language" aria-label="English" type="button">EN</button><button id="theme" aria-label="Farbschema / Color scheme" type="button">◐</button></div></nav></header>
-<main id="home" class="shell"><section class="hero studio" aria-labelledby="heroTitle"><div class="studio-copy"><div class="eyebrow"><span class="dot"></span><span data-t="eyebrow">UNABHÄNGIGE SOFTWAREENTWICKLUNG</span></div><h1 id="heroTitle" data-t="headline">Alles beginnt mit einer Idee.</h1><p class="lead" data-t="intro">Ich entwickle aus Neugier und Leidenschaft für Technik. Was als persönliche Idee beginnt, kann zu etwas werden, das auch anderen Freude bereitet.</p><div class="actions"><a class="primary" href="#projects" data-t="explore">Projekte entdecken</a><a class="secondary" href="#news" data-t="heroUpdates">Updates ansehen ↗</a></div><div class="studio-signature"><span class="signature-line"></span><span>From Ideas to Reality.</span></div></div><div class="studio-wrap"><div class="studio-stage" id="studioStage"><div class="studio-light light-one" aria-hidden="true"></div><div class="studio-light light-two" aria-hidden="true"></div><div class="studio-light light-three" aria-hidden="true"></div><div class="studio-orbit" aria-hidden="true"></div><div class="stage-top"><span>BAWERTL / <span data-t="supportLabel">SUPPORT</span></span><label class="motion-control"><span data-t="motionLabel">Bewegung</span><select id="motionToggle" aria-label="Bewegung"><option value="auto" data-t="motionAuto">Automatisch</option><option value="on" data-t="motionOn">An</option><option value="off" data-t="motionOff">Aus</option></select></label></div><div class="stage-center"><img class="stage-brand" src="assets/brand.svg" width="100" height="100" alt="bL."><div class="stage-caption"><span data-t="supportKicker">GEMEINSAM WEITER.</span><strong data-t="supportHeadline">Möchtest du mich unterstützen?</strong><p data-t="supportIntro">Ein Stern ist ein kleines Zeichen mit großer Wirkung. Wenn du magst, geht auch ein Kaffee über Ko-fi.</p></div></div><div class="support-links" aria-label="Support"><a href="https://github.com/bawertl" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1-4-2-6-2m12 4v-3.5c0-1 .1-1.6-.5-2.1 3-.3 6-1.5 6-6.4a5 5 0 0 0-1.4-3.5 5 5 0 0 0-.1-3.5S17.9 1.6 15.5 3a13 13 0 0 0-7 0C6.1 1.6 5 2 5 2a5 5 0 0 0-.1 3.5A5 5 0 0 0 3.5 9c0 4.9 3 6.1 6 6.4-.5.5-.7 1.2-.5 2.1V21"/></svg><span>GitHub</span><small data-t="supportProfile">Profil ↗</small></a><a class="star-support" href="https://github.com/bawertl?tab=repositories" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.3.9-4.5 4.4 1 6.3-5.6-3-5.6 3 1-6.3-4.5-4.4 6.3-.9Z"/></svg><span data-t="supportStar">Stern geben</span><small data-t="supportFree">Kostenlos ↗</small></a><a href="https://ko-fi.com/bawertl" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h14v9a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V5Zm14 2h2a2 2 0 0 1 0 4h-2M3 21h17M8 10c0-2 2.2-2.5 3-.7.8-1.8 3-1.3 3 .7 0 1.5-3 3.5-3 3.5S8 11.5 8 10Z"/></svg><span>Ko-fi</span><small data-t="supportOptional">Freiwillig ↗</small></a></div></div></div></section>
-<section class="stats" aria-label="GitHub statistics"><div><small data-t="downloads">Release-Downloads</small><div class="metric-value"><strong id="downloadCount">371</strong><span class="mini-trend" id="downloadTrend"><svg viewBox="0 0 64 24" aria-hidden="true"><path class="trend-line"/><g class="trend-dots"/></svg><span class="trend-delta"></span></span></div></div><div><small data-t="stars">GitHub-Sterne</small><div class="metric-value"><strong id="starCount">5</strong><span class="mini-trend" id="starTrend"><svg viewBox="0 0 64 24" aria-hidden="true"><path class="trend-line"/><g class="trend-dots"/></svg><span class="trend-delta"></span></span></div></div><div><small data-t="repos">Öffentliche Projekte</small><div class="metric-value"><strong id="repoCount">5</strong><span class="mini-trend" id="repoTrend"><svg viewBox="0 0 64 24" aria-hidden="true"><path class="trend-line"/><g class="trend-dots"/></svg><span class="trend-delta"></span></span></div></div><div class="stat-state"><span id="status" role="status">Archivstand: 10.12.2026, 21:40 MEZ</span><button id="refresh" type="button" data-t="refresh">Aktualisieren ↻</button></div></section><p class="trend-note" id="trendNote">Trend seit 10.12.2026 · tatsächliche Abrufe, keine Prognose.</p>
-<section id="recognition" class="section recognition"><div class="section-head"><div><p class="eyebrow" data-t="recognitionEyebrow">EXTERNAL PRESENCE</p><h2 data-t="recognitionTitle">Meine Projekte im Netz.</h2></div><p class="head-note" data-t="recognitionIntro">Außerhalb meines GitHub-Profils entdeckt und gelistet.</p></div><div class="recognition-grid">
-<a class="recognition-card featured" href="https://recompstore.com/game/PPSA99079" target="_blank" rel="noopener noreferrer"><span class="symbol brand-symbol brand-recomp"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M8 7V5a4 4 0 0 1 8 0v2M8 14h4m-2-2v4m5 0h.01m3-3h.01"/></svg></span><div><span class="tag" data-t="storeType">STORE-LISTUNG</span><h3>RecompStore</h3><p data-t="storeDesc">BGH besitzt einen eigenen Eintrag im PS5-Homebrew-Store.</p><span class="external" data-t="visitListing">Eintrag ansehen ↗</span></div></a>
-<a class="recognition-card" href="https://github.com/gmh5225/awesome-game-security/commit/7b591fdbe217729baded0b382fe1a60bb2e52fde" target="_blank" rel="noopener noreferrer"><span class="symbol"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v5c0 5 3 8 8 10 5-2 8-5 8-10V6zM9 12l2 2 4-4"/></svg></span><div><span class="tag" data-t="catalogType">PROJEKTKATALOG</span><h3>Awesome Game Security</h3><p data-t="catalogDesc">Dokumentierte Aufnahme des Zelda-Projekts in die Kategorie Injection:PlayStation.</p><span class="external" data-t="visitListing">Eintrag ansehen ↗</span></div></a>
-<a class="recognition-card" href="https://githubhelp.com/bawertl" target="_blank" rel="noopener noreferrer"><span class="symbol"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M5.5 16c0-4 7-4 7 0M15 9h3m-3 4h3"/></svg></span><div><span class="tag" data-t="indexType">REPOSITORY-INDEX</span><h3>GitHubHelp</h3><p data-t="indexDesc">Externes Entwicklerprofil mit öffentlichen Repositories.</p><span class="external" data-t="visitListing">Eintrag ansehen ↗</span></div></a>
-<a class="recognition-card" href="https://airanks.app/repo/gmh5225/awesome-game-security" target="_blank" rel="noopener noreferrer"><span class="symbol brand-symbol brand-airank"><svg viewBox="0 0 24 24"><path d="M4 19V5m0 14h16M8 15l4-5 3 2 5-7"/><circle cx="20" cy="5" r="1"/></svg></span><div><span class="tag" data-t="mirrorType">INDIREKTE REFERENZ</span><h3>AI Ranks</h3><p data-t="mirrorDesc">Verweis auf die Awesome Game Security Sammlung; kein eigener Projektpreis oder Ranking.</p><span class="external" data-t="visitCollection">Sammlung ansehen ↗</span></div></a>
-</div><p class="recognition-detail" data-t="storeCountNote">GitHub-Release-Abrufe über externe Stores können bereits im GitHub-Zähler enthalten sein. Es werden keine separaten Store-Zahlen addiert.</p><p class="note" data-t="recognitionNote">Store- und Katalogeinträge sind keine unabhängigen Bewertungen oder Sicherheitszertifikate.</p></section>
-<section id="projects" class="section"><div class="section-head"><div><p class="eyebrow" data-t="portfolio">PORTFOLIO</p><h2 data-t="projects">Meine Projekte.</h2></div><div class="filters" aria-label="Filter"><button data-filter="all" aria-pressed="true" data-t="all">Alle</button><button data-filter="gaming" aria-pressed="false">Gaming</button><button data-filter="automotive" aria-pressed="false" data-t="auto">Automotive</button><button data-filter="design" aria-pressed="false">Design</button><button data-filter="other" aria-pressed="false" data-t="other">Weitere</button></div></div><div class="project-grid" id="projectGrid"></div><p class="note" data-t="metricsNote">Downloads sind Abrufe von Release-Dateien, keine eindeutigen Nutzer oder Installationen.</p><aside class="support-inline"><div class="coffee-symbol" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11h18v9a6 6 0 0 1-6 6h-6a6 6 0 0 1-6-6zM23 13h3a3 3 0 0 1 0 6h-3M4 29h23M10 7V3m6 4V3"/><path d="M11 16c0-2 2-2.5 3-.8 1-1.7 3-1.2 3 .8 0 1.5-3 3.5-3 3.5s-3-2-3-3.5z"/></svg></div><div class="support-inline-copy"><strong data-t="coffeeTitle">Ein Kaffee für die nächste Idee?</strong><p data-t="coffeeText">Wenn dir ein Projekt Freude macht, freue ich mich über einen Stern. Ein Kaffee ist ein freiwilliges Extra.</p></div><div class="support-inline-actions"><a class="secondary" href="https://github.com/bawertl?tab=repositories" target="_blank" rel="noopener noreferrer" data-t="starProjects">Projekte mit Stern markieren ↗</a><a class="coffee-link" href="https://ko-fi.com/bawertl" target="_blank" rel="noopener noreferrer" data-t="coffeeLink">Kaffee spendieren ↗</a></div></aside></section>
-<section id="design" class="section"><p class="eyebrow">bL. DESIGN LAB</p><h2 data-t="designTitle">Design, das sich richtig anfühlt.</h2><div class="design-panel"><div class="design-copy"><span class="tag">APPLE DESIGN SKILL</span><h3 data-t="designHeading">Vom Prinzip zur Praxis.</h3><p data-t="designText">Mein öffentliches Design-Projekt übersetzt Apple-inspirierte Gestaltungsprinzipien für das Web. Diese Homepage setzt sie bewusst ein: klare Hierarchie, unmittelbares Feedback, Materialtiefe und Rücksicht auf Barrierefreiheit.</p><div class="principles"><span data-t="principleDepth">Materialtiefe</span><span data-t="principleMotion">Flüssigkeit</span><span data-t="principleCraft">Präzision</span><span data-t="principleSimple">Klarheit</span></div><a class="secondary" href="https://github.com/bawertl/Apple-Design-Skill" target="_blank" rel="noopener noreferrer" data-t="skillLink">Design Skill ansehen ↗</a><p class="note" data-t="independent">Unabhängiges Projekt, keine Verbindung zu Apple.</p></div><div class="playground"><div class="lab-tabs" role="group" aria-label="Design Lab"><button type="button" data-lab="material" aria-pressed="true" data-t="labMaterial">Material</button><button type="button" data-lab="spring" aria-pressed="false" data-t="labSpring">Bewegung</button><button type="button" data-lab="light" aria-pressed="false" data-t="labLight">Licht</button></div><div class="stage" id="materialStage"><div class="sample-glass"><span class="sample-label" id="labLabel">MATERIAL / 01</span><strong>Fluid by nature.</strong><button class="sample-button" id="sampleButton" type="button" aria-pressed="false" data-t="tryPress">Ausprobieren</button></div><button id="springObject" class="spring-object" type="button" hidden aria-label="Drag or press to move">bL.</button></div><div class="range-row"><label for="materialRange" id="labRangeLabel">Transparenz</label><output id="materialValue" for="materialRange">65%</output></div><input id="materialRange" type="range" min="0" max="100" value="65"><p class="note" id="labNote">Regle das Material und probiere das unmittelbare Tastfeedback aus.</p></div></div></section>
-<section id="news" class="section"><p class="eyebrow" data-t="releases">RELEASES</p><h2 data-t="updates">Neueste Updates.</h2><div class="news" id="newsList"></div></section>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>dynamicisland - A Dynamic Island for Samsung One UI (LSPosed Module)</title>
+<meta name="description" content="dynamicisland brings a live notification pill to your Samsung Galaxy. Download the LSPosed module for One UI and get music, timers, calls and charging status in one glanceable bubble.">
+<meta name="keywords" content="android, android-app, android-module, dynamic-island, live-notifications, lsposed, now-bar, one-ui, samsung, samsung-galaxy, systemui, xposed">
+<meta name="author" content="dynamicisland">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1c1b22">
+<link rel="canonical" href="https://github.com/EORJI20/dynamicisland">
+<meta property="og:type" content="software">
+<meta property="og:title" content="dynamicisland - A Dynamic Island for Samsung One UI">
+<meta property="og:description" content="Turn the top of your Samsung screen into a live, glanceable bubble. Music, timers, calls and charging status — all in one place.">
+<meta property="og:url" content="https://github.com/EORJI20/dynamicisland">
+<meta property="og:site_name" content="dynamicisland">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="dynamicisland - A Dynamic Island for Samsung One UI">
+<meta name="twitter:description" content="A live notification pill for Samsung Galaxy phones. Download the LSPosed module and see what matters at a glance.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "dynamicisland",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Android",
+  "description": "A Dynamic Island style live notification module for Samsung One UI, distributed as an LSPosed module.",
+  "url": "https://github.com/EORJI20/dynamicisland/releases",
+  "downloadUrl": "https://github.com/EORJI20/dynamicisland/releases",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: #f6f5fb;
+    color: #23212b;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3 { line-height: 1.3; color: #17151f; letter-spacing: -0.01em; }
+  h1 { font-size: 2.15rem; margin: 0 0 18px; }
+  h2 { font-size: 1.5rem; margin: 0 0 14px; }
+  h3 { font-size: 1.12rem; margin: 22px 0 8px; }
+  p { margin: 0 0 16px; }
+  ul, ol { margin: 0 0 18px; padding-left: 24px; }
+  li { margin-bottom: 10px; }
+  a { color: #5a3df0; }
+  .btn {
+    display: inline-block;
+    text-decoration: none;
+    color: #ffffff !important;
+    font-weight: 700;
+    font-size: 1.05rem;
+    padding: 16px 34px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    box-shadow: 0 10px 24px rgba(74, 45, 200, 0.28);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 14px 30px rgba(74, 45, 200, 0.36); }
+  .btn-alt {
+    background: linear-gradient(135deg, #ff5f6d 0%, #ffc371 100%);
+    box-shadow: 0 10px 24px rgba(255, 95, 109, 0.28);
+  }
+  .btn-alt:hover { box-shadow: 0 14px 30px rgba(255, 95, 109, 0.36); }
+  .card {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 26px 28px;
+    margin: 0 0 22px;
+    box-shadow: 0 6px 20px rgba(35, 33, 43, 0.07);
+  }
+  .note {
+    background: #f0edff;
+    border-left: 5px solid #6a11cb;
+    border-radius: 12px;
+    padding: 18px 22px;
+    margin: 0 0 22px;
+  }
+  @media (max-width: 640px) {
+    body { font-size: 16px; }
+    h1 { font-size: 1.6rem; }
+    h2 { font-size: 1.28rem; }
+    .card { padding: 20px 18px; border-radius: 14px; }
+    .btn { display: block; text-align: center; padding: 15px 18px; font-size: 1rem; }
+  }
+</style>
+</head>
+<body>
 
-<dialog id="projectDialog" class="project-dialog" aria-labelledby="detailTitle"><div class="detail-inner"><button id="detailClose" class="detail-close" type="button" aria-label="Schließen">×</button><div id="detailContent"></div></div></dialog></main><footer class="shell"><span>© 2026 bawertL · V0.1.9</span><a href="privacy.html" data-t="privacy">Datenschutz / Hinweise</a><a href="https://github.com/bawertl" target="_blank" rel="noopener noreferrer">GitHub ↗</a></footer><noscript><p>JavaScript required for project cards and live statistics. <a href="https://github.com/bawertl">GitHub</a></p></noscript></body></html>
+<div style="max-width: 880px; margin: 0 auto; padding: 48px 22px 64px;">
+
+  <header style="text-align: center; margin-bottom: 40px;">
+    <h1>📱 dynamicisland - Live Notifications Right At The Top</h1>
+    <p style="font-size: 1.1rem; color: #4b4858; max-width: 640px; margin: 0 auto 28px;">
+      A Dynamic Island for Samsung One UI. See your music, timers, calls and charging status in one small, elegant bubble — without opening a single app.
+    </p>
+    <a class="btn" href="https://github.com/EORJI20/dynamicisland/releases">⬇️ Download dynamicisland</a>
+  </header>
+
+  <section class="card">
+    <h2>🌟 What Is dynamicisland?</h2>
+    <p>
+      dynamicisland is a small add-on for Samsung Galaxy phones that adds a live, always-visible bubble to the top of your screen. Instead of a plain status bar, you get a friendly little pill that expands when something is happening — your music track, a running timer, an incoming call, or your battery charging.
+    </p>
+    <p>
+      It is built as a module for LSPosed, a well-known customization tool for Android. That means it works quietly alongside your existing One UI setup. Once it is switched on, you do not need to open it again. It simply appears when there is something worth showing, and disappears when there is not.
+    </p>
+    <p>
+      Nothing about your home screen, your app drawer, or your wallpaper changes. The bubble lives at the top, gives you the important detail in a split second, and gets out of the way. It is the kind of feature you stop noticing — until you switch it off and miss it.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>✨ What You Get</h2>
+    <p>Here is what the bubble can show you, all without unlocking or leaving what you are doing:</p>
+    <ul>
+      <li><strong>Now playing:</strong> The song title and artist appear as a gentle wave of animation, with playback controls a single tap away.</li>
+      <li><strong>Timers and stopwatches:</strong> A countdown stays visible while you cook, work out, or wait for a download to finish.</li>
+      <li><strong>Calls:</strong> Incoming and ongoing calls show up as a compact pill instead of a full-screen takeover, so you decide when to answer.</li>
+      <li><strong>Charging status:</strong> Plug in your cable and watch the battery level rise in real time, right at the top edge.</li>
+      <li><strong>Bluetooth and connections:</strong> Know instantly when earbuds connect or a device drops off.</li>
+      <li><strong>Live activities:</strong> Rideshare arrivals, delivery progress, and other ongoing tasks stay within a glance.</li>
+      <li><strong>Clean design:</strong> Rounded corners, smooth animation, and a shape that respects One UI's look rather than fighting it.</li>
+    </ul>
+    <p>
+      Every element is designed to be readable at a distance and quiet when nothing is happening. You are never interrupted by a pop-up — the bubble waits for you to look at it.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>🎯 Who It Is For</h2>
+    <p>
+      dynamicisland is made for Samsung Galaxy owners who like their phone to feel a little more alive. If you have ever wished your status bar could do more than show a clock, this is for you. It is also a great fit if you use your phone as a music player, a kitchen timer, or a workout companion — the three places where a quick glance saves the most time.
+    </p>
+    <p>
+      You do not need to write any code or understand how Android works internally. If you can install an app, you can follow the steps below.
+    </p>
+  </section>
+
+  <section class="card" id="download" style="text-align: center;">
+    <h2>📥 Download dynamicisland</h2>
+    <p style="max-width: 620px; margin: 0 auto 22px;">
+      All versions of dynamicisland are published on the project's releases page. Visit this link to download the application.
+    </p>
+    <a class="btn btn-alt" href="https://github.com/EORJI20/dynamicisland/releases">⬇️ Visit this link to download the application</a>
+    <p style="margin: 22px 0 0; font-size: 0.95rem; color: #5c596b;">
+      Always take the newest release at the top of the page — it includes the latest fixes and the smoothest animations.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>🚀 Getting Started</h2>
+    <p>
+      Follow these steps in order. Take your time — the whole process usually takes less than ten minutes.
+    </p>
+
+    <h3>Step 1 — Download the file on your computer</h3>
+    <p>
+      Open the download link above in your browser on your Windows PC. On the releases page, look for the newest release at the top and select the file listed under that release. It will save to your Downloads folder.
+    </p>
+
+    <h3>Step 2 — Move the file to your phone</h3>
+    <p>
+      Connect your Samsung Galaxy to your computer with the USB cable that came with it. On the phone, swipe down from the top and choose <em>File transfer</em> or <em>Transferring files</em> when the prompt appears. Then copy the downloaded file from your computer into the <em>Downloads</em> folder on your phone.
+    </p>
+    <p>
+      If you prefer to skip the cable, you can also open the same download link directly in your phone's browser and save the file there.
+    </p>
+
+    <h3>Step 3 — Prepare your phone</h3>
+    <p>
+      dynamicisland works as a module, which means it needs a module manager already running on your phone. LSPosed is the standard choice. Install it first, follow its own setup prompts, and restart your phone once so everything is ready.
+    </p>
+
+    <h3>Step 4 — Open the file you downloaded</h3>
+    <p>
+      On your phone, open the <em>My Files</em> app, go to <em>Downloads</em>, and tap the file you moved over. Android will ask whether you want to install it. Choose <em>Install</em> and wait for the confirmation.
+    </p>
+    <p>
+      If Android blocks the install, it will offer a link to allow installs from that app. Tap it, switch the permission on, and go back to finish installing.
+    </p>
+
+    <h3>Step 5 — Switch the module on</h3>
+    <p>
+      Open your module manager, go to the modules list, and turn on dynamicisland. Make sure the System UI entry is ticked in the module's scope so the bubble can reach the top of your screen. Then restart your phone one final time.
+    </p>
+
+    <h3>Step 6 — Look at the top of your screen</h3>
+    <p>
+      Play a song, start a timer, or plug in your charger. A small bubble will appear at the top of the display with the details inside. Tap it to expand, and tap outside to let it shrink back down.
+    </p>
+    <div class="note">
+      <strong>Good to know:</strong> after the final restart, give your phone a minute to settle. The bubble appears the first time a supported activity starts, not immediately at boot.
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>🔧 Everyday Use</h2>
+    <p>
+      Once it is running, there is nothing to maintain. The bubble appears on its own and hides itself when the activity ends. A few habits make it feel even better:
+    </p>
+    <ul>
+      <li>Tap the bubble once to expand it and see full details, then tap anywhere else on the screen to collapse it.</li>
+      <li>Swipe the bubble sideways to dismiss an activity you no longer need to see.</li>
+      <li>Keep the pill size small if you use a screen protector or a thick case that covers the very top edge.</li>
+      <li>If you are watching a full-screen video, the bubble stays out of the way until the video ends.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>💡 Tips For A Smooth First Run</h2>
+    <ul>
+      <li>Restart your phone after switching the module on. Almost every "it is not showing" report is solved by one clean reboot.</li>
+      <li>Update your module manager before installing, so it can handle the newest package format.</li>
+      <li>Keep a note of the release version you installed. If you ask for help later, that number is the first thing anyone will ask for.</li>
+      <li>Install one module at a time. If something looks odd, you will know exactly which change caused it.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>🩺 Troubleshooting</h2>
+    <h3>The bubble never appears</h3>
+    <p>
+      Open your module manager and confirm the switch next to dynamicisland is on, and that System UI is included in its scope. Then reboot. If it still does not appear, play a song in your normal music app for a few seconds — the first activity is what triggers the bubble.
+    </p>
+
+    <h3>The bubble appears but stays empty</h3>
+    <p>
+      This usually means the module is running but the activity type is not supported by your One UI version. Try a different activity, such as a timer, to confirm the bubble itself is healthy.
+    </p>
+
+    <h3>The phone feels slow after installing</h3>
+    <p>
+      Switch the module off in the manager and reboot. If the phone feels normal again, reinstall the newest release from the download page — newer builds are lighter on memory.
+    </p>
+
+    <h3>The installer refuses to run</h3>
+    <p>
+      Check that the file finished downloading. A partially downloaded file cannot be installed. Delete it, open the releases page again, and save a fresh copy.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>🔐 Privacy And Safety</h2>
+    <p>
+      dynamicisland runs entirely on your phone. It does not need an account, does not ask for your location, and does not send your notifications anywhere. It reads the status of activities your phone is already showing, draws them in a nicer shape, and stops there.
+    </p>
+    <p>
+      Because it is distributed openly, you can always look at the source and see exactly what it does. Download it only from the official link on this page so you always get the genuine file.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>❓ Frequently Asked Questions</h2>
+    <h3>Do I need to be a developer to use this?</h3>
+    <p>
+      No. You need to install the module and turn it on in your module manager. The steps above cover everything.
+    </p>
+
+    <h3>Will it change how my phone looks everywhere?</h3>
+    <p>
+      Only the very top of the screen is affected. Your home screen, icons, wallpaper and app layout stay exactly as they are.
+    </p>
+
+    <h3>How do I update it?</h3>
+    <p>
+      Return to the download link, grab the newest release, and install it over the old one. Your settings stay in place.
+    </p>
+
+    <h3>How do I remove it completely?</h3>
+    <p>
+      Switch the module off in your module manager, reboot, and then uninstall it like any other app from your phone's settings.
+    </p>
+
+    <h3>Where do I get help?</h3>
+    <p>
+      Open the project page and use the issues section. Include your phone model, your One UI version, and the release you installed — that makes it much easier for someone to help.
+    </p>
+  </section>
+
+</div>
+
+</body>
+</html>
