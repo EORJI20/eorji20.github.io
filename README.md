@@ -1,4 +1,4 @@
-# bawertL Developer Website V0.1.8
+# bawertL Developer Website V0.1.9
 
 Lokale, noch nicht veröffentlichte Weiterentwicklung auf Grundlage von V0.1.5. V0.1.4 bleibt verworfen. HTML, CSS und JavaScript ohne Buildprozess. Keine neuen GitHub-Repositories oder Einstellungen wurden angelegt.
 
@@ -48,3 +48,7 @@ Kompakte V0.1.3-Proportionen, echte Statistik-Messpunkte (Archivstand 10.12.2026
 - AI Rank: Ladeversuch über den üblichen Favicon-Endpunkt `https://airanks.app/favicon.ico`; dieser ist nicht bestätigt. Bei Ladefehler bleibt das vorhandene Symbol sichtbar. Externe Originaldateien konnten nicht abgerufen werden; kein nachgezeichnetes Fremdlogo.
 - Keine bestätigte ProsperoStore-Listung hinzugefügt.
 - Bestehende GitHub Actions, gemeinsame Statistiken, Daten, Konfiguration und übrige Projektbilder unverändert.
+
+## V0.1.9 – Kompakter Abschluss
+- Roadmap und Über-mich-Bereich vollständig aus der Homepage entfernt, einschließlich Navigation und zugehöriger deutscher/englischer Texte. Neueste Updates bleiben erhalten.
+- Alle übrigen Inhalte und Funktionen unverändert; Workflow, Statistikdaten, Konfiguration und Logos nicht im Update enthalten.
